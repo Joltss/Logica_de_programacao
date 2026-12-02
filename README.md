@@ -18,3 +18,12 @@ git config --global user.name "Joltss"
 git add .
 git command -m "nome da atualização"
 git push 
+
+##  ROTINA PARA ATUALIZAR O LOCAL (DOWNLOAD)
+git pull origin main 
+
+<!-- o main é a brach principal do reporsitorio -->
+
+## USO DE BRANCH
+git branch
+<!--diz em qual branch vc estar -->
