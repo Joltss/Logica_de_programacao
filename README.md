@@ -26,4 +26,13 @@ git pull origin main
 
 ## USO DE BRANCH
 git branch
-<!--diz em qual branch vc estar -->
+<!--lista as branchs(ramos da arvore principal) -->
+
+git switch -c nomenovabrach
+<!-- cria uma branch-->
+
+git switch nomedabranch
+<!--para mudar de branch-->
+
+git push -u origin nomedabranch
+<!-- sempre na primeira vez,depois só use o git push-->

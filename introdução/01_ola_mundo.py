@@ -1,0 +1,6 @@
+print("olá mundo")
+print("aqui é o jão")
+print("estou no curso de lógica de programação")
+print("="*40)
+print("SENAC/IJCPM")
+print("land desce sol ring + arcane signet + elfo de llowar")
