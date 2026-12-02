@@ -16,7 +16,7 @@ git config --global user.name "Joltss"
 
 ## ROTINA PARA ATUALIZAR O REPERTÓRIO
 git add .
-git command -m "nome da atualização"
+git commit -m "nome da atualização"
 git push 
 
 ##  ROTINA PARA ATUALIZAR O LOCAL (DOWNLOAD)
