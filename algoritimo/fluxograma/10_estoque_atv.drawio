@@ -1,0 +1,56 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="fVC9CVH2mHQixowXphG-">
+    <mxGraphModel dx="1468" dy="943" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;(INÍCIO)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Identificar produto]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Definir estoque inicial]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Definir entradas e saídas]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Calcular estoque final]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[SAÍDA: Exibir produto e estoque final]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;(FIM)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="279" x="423" y="-42" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="fim" vertex="1">
+          <mxGeometry height="80" width="80" x="241" y="19" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-15" edge="1" parent="1" source="DY6Ii3qiDQvR8pPqFNNb-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DY6Ii3qiDQvR8pPqFNNb-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="-301" y="-54" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-13" edge="1" parent="1" source="DY6Ii3qiDQvR8pPqFNNb-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="DY6Ii3qiDQvR8pPqFNNb-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="213" y="207" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Calcular estoque final" vertex="1">
+          <mxGeometry height="64" width="116" x="34" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-12" edge="1" parent="1" source="DY6Ii3qiDQvR8pPqFNNb-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="DY6Ii3qiDQvR8pPqFNNb-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Definir entradas e saídas" vertex="1">
+          <mxGeometry height="60" width="120" x="32" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-11" edge="1" parent="1" source="DY6Ii3qiDQvR8pPqFNNb-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="DY6Ii3qiDQvR8pPqFNNb-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Definir estoque inicial" vertex="1">
+          <mxGeometry height="60" width="120" x="-147" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-10" edge="1" parent="1" source="DY6Ii3qiDQvR8pPqFNNb-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="DY6Ii3qiDQvR8pPqFNNb-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Identificar produto" vertex="1">
+          <mxGeometry height="60" width="120" x="-321" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-14" edge="1" parent="1" source="DY6Ii3qiDQvR8pPqFNNb-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="281" y="101" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DY6Ii3qiDQvR8pPqFNNb-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="Exibir produto e estoque final" vertex="1">
+          <mxGeometry height="104.5" width="116" x="223" y="165" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

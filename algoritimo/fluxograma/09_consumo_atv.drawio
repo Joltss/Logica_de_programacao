@@ -1,0 +1,42 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="lXN7m3hquOHHhnWCRjLR">
+    <mxGraphModel dx="1468" dy="1343" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2tETj904s-FinxHWQ_Yw-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;(INÍCIO)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Definir distância e litros]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Dividir distância por litros]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[SAÍDA: Exibir consumo em km/L]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;(FIM)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="195" width="205" x="427" y="-503" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="fim" vertex="1">
+          <mxGeometry height="80" width="80" x="259" y="-342" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-7" edge="1" parent="1" source="2tETj904s-FinxHWQ_Yw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="2tETj904s-FinxHWQ_Yw-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-255" y="-260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="-295" y="-219" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-9" edge="1" parent="1" source="2tETj904s-FinxHWQ_Yw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="2tETj904s-FinxHWQ_Yw-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Dividir distância por litros" vertex="1">
+          <mxGeometry height="60" width="136" x="-112" y="-332" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-8" edge="1" parent="1" source="2tETj904s-FinxHWQ_Yw-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="2tETj904s-FinxHWQ_Yw-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Definir distância e litros" vertex="1">
+          <mxGeometry height="60" width="120" x="-315" y="-332" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-10" edge="1" parent="1" source="2tETj904s-FinxHWQ_Yw-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="2tETj904s-FinxHWQ_Yw-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2tETj904s-FinxHWQ_Yw-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="Exibir consumo em Km/L" vertex="1">
+          <mxGeometry height="93" width="100" x="92" y="-348.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

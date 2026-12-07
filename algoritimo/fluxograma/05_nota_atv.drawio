@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="xZHC6AW95nYlrTbYTkt4">
+    <mxGraphModel dx="1468" dy="943" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;(INÍCIO)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Definir as duas notas]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Somar notas e dividir por 2]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[SAÍDA: Exibir média]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;(FIM)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="208" width="162" x="294" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Fim" vertex="1">
+          <mxGeometry height="80" width="80" x="152" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-7" edge="1" parent="1" source="mvtzffJAOF-2Y5C-FiaK-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mvtzffJAOF-2Y5C-FiaK-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Início" vertex="1">
+          <mxGeometry height="80" width="80" x="-282" y="-43" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-9" edge="1" parent="1" source="mvtzffJAOF-2Y5C-FiaK-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mvtzffJAOF-2Y5C-FiaK-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Somar notas e dividir por 2" vertex="1">
+          <mxGeometry height="60" width="120" x="-82" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-8" edge="1" parent="1" source="mvtzffJAOF-2Y5C-FiaK-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mvtzffJAOF-2Y5C-FiaK-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Definir as duas notas" vertex="1">
+          <mxGeometry height="60" width="120" x="-202" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-10" edge="1" parent="1" source="mvtzffJAOF-2Y5C-FiaK-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mvtzffJAOF-2Y5C-FiaK-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mvtzffJAOF-2Y5C-FiaK-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="Exibir média" vertex="1">
+          <mxGeometry height="80" width="80" x="38" y="234" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
