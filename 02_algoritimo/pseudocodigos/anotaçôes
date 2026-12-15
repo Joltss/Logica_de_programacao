@@ -1,0 +1,7 @@
+variaveis
+
+1.para números inteiros utilize int 
+int(input(""))
+
+2.para valores utilize float
+float(input(""))

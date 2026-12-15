@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="-d8faxdM7iudd0tQ2Lte">
+    <mxGraphModel dx="1468" dy="943" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="47CqiKJqruznAO2QXCB8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;(INÍCIO)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Definir horas e tarifa]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[PROCESSAMENTO: Calcular valor a pagar]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;[SAÍDA: Exibir total]&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ↓&lt;/div&gt;&lt;div&gt;(FIM)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="221" width="177" x="496" y="-59" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="fim" vertex="1">
+          <mxGeometry height="80" width="80" x="310" y="151.5" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-11" edge="1" parent="1" source="47CqiKJqruznAO2QXCB8-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="47CqiKJqruznAO2QXCB8-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="-288" y="11.5" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-9" edge="1" parent="1" source="47CqiKJqruznAO2QXCB8-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="47CqiKJqruznAO2QXCB8-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Calcular valor a pagar" vertex="1">
+          <mxGeometry height="60" width="120" x="-7" y="91.5" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-8" edge="1" parent="1" source="47CqiKJqruznAO2QXCB8-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="47CqiKJqruznAO2QXCB8-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Definir horas e tarifa" vertex="1">
+          <mxGeometry height="60" width="120" x="-157" y="21.5" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-10" edge="1" parent="1" source="47CqiKJqruznAO2QXCB8-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="47CqiKJqruznAO2QXCB8-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47CqiKJqruznAO2QXCB8-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="Exibir total" vertex="1">
+          <mxGeometry height="80" width="80" x="152" y="151.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

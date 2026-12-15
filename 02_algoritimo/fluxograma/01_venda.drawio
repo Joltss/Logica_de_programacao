@@ -1,0 +1,39 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="6plR2_loRudCXClpJTJb">
+    <mxGraphModel dx="5287" dy="3054" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-16" edge="1" parent="1" source="bCnaCPWn8lzA6UvhCChr-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="bCnaCPWn8lzA6UvhCChr-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="INICIO" vertex="1">
+          <mxGeometry height="122" width="122" x="-3798" y="-2056" as="geometry" />
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="FIM" vertex="1">
+          <mxGeometry height="122" width="122" x="-3417" y="-2056" as="geometry" />
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-21" edge="1" parent="1" source="bCnaCPWn8lzA6UvhCChr-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="bCnaCPWn8lzA6UvhCChr-20">
+          <mxGeometry relative="1" x="-0.0022" as="geometry">
+            <mxPoint x="-3623.758620689655" y="-1704.9655172413793" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="DEFENIR PREÇO = 50 e QUANTIDADE =3" vertex="1">
+          <mxGeometry height="60" width="251" x="-3785" y="-1868" as="geometry" />
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-19" edge="1" parent="1" source="bCnaCPWn8lzA6UvhCChr-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="bCnaCPWn8lzA6UvhCChr-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-15" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#E8C36A;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFF6E0;" value="EXIBIR TOTAL" vertex="1">
+          <mxGeometry height="122" width="109" x="-3404" y="-1852" as="geometry" />
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-22" edge="1" parent="1" source="bCnaCPWn8lzA6UvhCChr-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="bCnaCPWn8lzA6UvhCChr-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bCnaCPWn8lzA6UvhCChr-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="CALCULAR TOTAL=PREÇO * QUANTIDADE" vertex="1">
+          <mxGeometry height="81" width="196" x="-3640" y="-1696" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
