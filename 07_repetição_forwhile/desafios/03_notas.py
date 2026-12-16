@@ -1,9 +1,5 @@
 total = 0
 aprovados = 0
-
-while True:
-
-
 # Crie uma repetição para cinco notas válidas.
 
 # Valide cada nota.
