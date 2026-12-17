@@ -4,6 +4,7 @@ for i in range(len(nomes)):
     ordem = i+1
     print(f"{ordem} Nome: {nomes[i]}")
 
+    print("Total de convidados: ",len(nomes))
 
 
 
